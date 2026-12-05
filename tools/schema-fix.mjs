@@ -37,6 +37,9 @@ export const SAME_AS = [
   'https://www.hotfrog.com/company/AIMMooAteaib2WeTOAy-Ww/all-seasons-locksmith/harrisburg/locksmiths',
   'https://www.cylex.us.com/company/all-seasons-locksmith-llc-40707120.html',
   'https://medium.com/@allseasonslocksmith',
+  'https://www.facebook.com/people/All-Seasons-Locksmith/61592792913639/',
+  'https://www.instagram.com/allseasonslocksmith/',
+  'https://x.com/allseasonslocks',
 ];
 
 export const FIXES = [
