@@ -40,6 +40,17 @@ export const SAME_AS = [
   'https://www.facebook.com/people/All-Seasons-Locksmith/61592792913639/',
   'https://www.instagram.com/allseasonslocksmith/',
   'https://x.com/allseasonslocks',
+  'https://www.americasmallbiz.com/harrisburg/business-services/all-seasons-locksmith',
+  'https://www.bizlinkbuilder.com/harrisburg/business-services/all-seasons-locksmith',
+  'https://www.biz411.org/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.bizbangboom.com/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.bizforgeusa.com/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.bizmaker.org/harrisburg/business-services/all-seasons-locksmith',
+  'https://www.bigbizstuff.com/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.bizblogusa.com/harrisburg/professional-services/allseasons-locksmith',
+  'https://www.bizbangamerica.com/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.autopros411.com/harrisburg/locksmith-security/all-seasons-locksmith',
+  'https://www.bizbuildboom.com/harrisburg/professional-services/all-seasons-locksmith',
 ];
 
 export const FIXES = [
