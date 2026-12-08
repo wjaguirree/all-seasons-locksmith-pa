@@ -49,6 +49,7 @@ export const SAME_AS = [
   'https://www.bigbizstuff.com/harrisburg/professional-services/all-seasons-locksmith',
   'https://www.bizblogusa.com/harrisburg/professional-services/allseasons-locksmith',
   'https://www.bizbangamerica.com/harrisburg/professional-services/all-seasons-locksmith',
+  'https://www.autopros411.com/harrisburg/locksmith-security/all-seasons-locksmith',
 ];
 
 export const FIXES = [
