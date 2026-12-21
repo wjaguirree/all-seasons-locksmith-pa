@@ -69,6 +69,8 @@ export const SAME_AS = [
   'https://listsbiz.com/business/all-seasons-locksmith',
   'https://www.abcdirectories.net/harrisburg/professional-services/all-seasons-locksmith',
   'https://www.linkcentre.com/profile/allseasonslocksmith/',
+  'https://local-biz.directory/listing/all-seasons-locksmith/',
+  'https://www.yplocal.com/harrisburg/business-professional-services/all-seasons-locksmith',
 ];
 
 export const FIXES = [
