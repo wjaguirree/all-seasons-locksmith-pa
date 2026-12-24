@@ -71,6 +71,7 @@ export const SAME_AS = [
   'https://www.linkcentre.com/profile/allseasonslocksmith/',
   'https://local-biz.directory/listing/all-seasons-locksmith/',
   'https://www.yplocal.com/harrisburg/business-professional-services/all-seasons-locksmith',
+  'https://maps.apple/p/fx.oDVGfCZZQ6I',
 ];
 
 export const FIXES = [
